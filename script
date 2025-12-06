@@ -1,4 +1,3 @@
-if game.PlaceId == 85050171250159 then
 local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
 
 local Window = Rayfield:CreateWindow({
